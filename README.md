@@ -1,2 +1,2 @@
-# bilancio-casa-2027
-Bilancio Casa 2027
+# BC27 App v0.1 — prova in sola consultazione
+Usa esclusivamente il progetto Supabase BC27 di prova. Nessuna scrittura contabile. Grafica CSS e icone BC26; HTML e JS nuovi. Accesso email/password; PIN, biometria, cache offline, quote, risparmio e backup rinviati. Saldi calcolati sui movimenti registrati dell’intero esercizio, anche futuri; riepilogo per mese. Verificare contro Excel: banca 8 €, contanti 0 €, uscite ordinarie gennaio 5 €, 12 movimenti, 5 annullati. Non pubblicata né collaudata nel browser. La chiave pubblicabile non è una chiave amministrativa; le autorizzazioni dipendono da RLS.
