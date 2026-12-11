@@ -1,1 +1,18 @@
-{"name": "Bilancio Casa 2027", "short_name": "BC27", "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "theme_color": "#123b36", "background_color": "#f4f7f5", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"}]}
+{
+  "name": "Bilancio Casa 2027",
+  "short_name": "Bilancio 2027",
+  "id": "./",
+  "start_url": "./test-v016.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#123b36",
+  "background_color": "#f4f7f5",
+  "icons": [
+    {
+      "src": "icons/bc27.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
