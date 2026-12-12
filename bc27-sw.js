@@ -1,4 +1,4 @@
-const CACHE='bc27-shell-v7';
+const CACHE='bc27-shell-v8';
 const paths=['bc27.html','app-v100.js','app-v101.js','test-v016.html','styles.css','config.js','app-v019.js','test-v019.html','test-v017.html','test-v018.html','manifest.webmanifest','icons/bc27-192.png','icons/bc27-512.png'];
 const urls=paths.map(p=>new URL(p,self.registration.scope).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(urls.map(u=>new Request(u,{cache:'reload'}))))));
