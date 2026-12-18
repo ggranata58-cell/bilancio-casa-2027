@@ -1,5 +1,5 @@
-const CACHE='bc27-shell-v11';
-const paths=['bc27.html','app-v100.js','app-v101.js','app-v102.js','app-v103.js','app-v104.js','test-v016.html','styles.css','config.js','app-v019.js','test-v019.html','test-v017.html','test-v018.html','manifest.webmanifest','icons/bc27-192.png','icons/bc27-512.png'];
+const CACHE='bc27-shell-v12';
+const paths=['bc27.html','app-v100.js','app-v101.js','app-v102.js','app-v103.js','app-v104.js','app-v105.js','test-v016.html','styles.css','config.js','app-v019.js','test-v019.html','test-v017.html','test-v018.html','manifest.webmanifest','icons/bc27-192.png','icons/bc27-512.png'];
 const urls=paths.map(p=>new URL(p,self.registration.scope).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(urls.map(u=>new Request(u,{cache:'reload'}))))));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('bc27-shell-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
